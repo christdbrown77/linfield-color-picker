@@ -1,0 +1,25 @@
+body {
+    transition: background-color 1s ease;
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+}
+
+#logo {
+    position: fixed;
+    bottom: 1rem;
+    right: 1rem;
+    width: 6rem;
+    height: 6rem;
+}
+
+#countdown {
+    font-size: 15vw; /* Make the text size responsive to the viewport width */
+    font-weight: bold;
+    text-align: center;
+    color: #333; /* Default text color */
+    transition: color 0.5s ease; /* Smooth transition for text color */
+}
